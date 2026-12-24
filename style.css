@@ -1,0 +1,159 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+    body {
+    background-color: #f5f5fa;
+    font-family: Arial;
+}
+h1 {
+    text-align: center;
+    margin: 40px;
+}
+.cont {
+    display: flex;
+    width: 800px;
+    height: 350px;
+    margin: auto;
+    background: white;
+    box-shadow: 20px 20px 20px 20px gray;
+}
+.login {
+    width: 50%;
+    padding: 40px;
+    box-shadow: 2px 2px 10px gray;
+}
+.login h2 {
+    margin-bottom: 30px;
+}
+.login form {
+    display: flex;
+    flex-direction: column;
+}
+.login button {
+    padding: 12px;
+    background: #ff4081;
+    color: white;
+    border: none;
+    border-radius: 20px;
+}
+.welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+.welcome label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.welcome a {
+    text-decoration: none;
+    color: gray;
+}
+
+.box2 {
+    width: 50%;
+    background: pink;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+
+    color: wheat;
+    gap: 20px;
+}
+.box2 h3{
+    font-size: 25px;
+    font-weight: bold;
+    color: red;
+}
+.box2 p{
+    font-size: 14px;
+    color:red;
+}
+.box2 button {
+    width: 130px;
+    padding: 10px 25px;
+    border: 1px solid white;
+    border-radius: 20px;
+    background: transparent;
+    color: white;
+}
+.login input[type="text"],
+.login input[type="password"]{
+    padding:12px;
+    margin: 10 px 0 20px;
+    border: none;
+    background:whitesmoke;
+    border-radius: 200px;
+
+}
+
+.social-login {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.social-login p {
+    text-align: center;
+    color: gray;
+}
+
+.social-login button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.social-login {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.social-login p {
+    color: gray;
+    margin-bottom: 15px;
+}
+
+.social-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social {
+    width: 45px;
+    height: 45px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.social img {
+    width: 20px;
+    height: 20px;
+}
+
+.social:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 10px #ccc;
+}
+
+
+
+
+
